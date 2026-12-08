@@ -3,15 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TPWFMXF4"></script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com 'sha256-RVjRT9AzepI1MldgM980I8BvKN0ynsh/ax0jDFMP+qg='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="theme-color" content="#2B3A52" />
+  <!-- Google Analytics. Visit statistics only: advertising uses are switched off below.
+       The short script is listed by its hash in the Content-Security-Policy line above.
+       If you change even one character of it, the browser will block it until the hash is updated. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
     gtag('js', new Date());
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TPWFMXF4"></script>
   <title>נטע שינפלד | עובדת סוציאלית קלינית ופסיכותרפיסטית – CBT</title>
-  <meta name="description" content="נטע שינפלד – עובדת סוציאלית קלינית ופסיכותרפיסטית, MSW מאוניברסיטת ישיבה בניו יורק, ובוגרת אוניברסיטת תל אביב. טיפול CBT מבוסס ראיות. האתר בתהליך עדכון." />
+  <meta name="description" content="נטע שינפלד – עובדת סוציאלית קלינית ופסיכותרפיסטית, MSW מאוניברסיטת ישיבה בניו יורק, ובוגרת אוניברסיטת תל אביב. טיפול CBT מבוסס ראיות." />
   <link rel="canonical" href="https://nettashoenfeld.com/" />
   <meta name="keywords" content="CBT, טיפול קוגניטיבי התנהגותי, עובדת סוציאלית קלינית, פסיכותרפיסטית, נטע שינפלד, MSW, טיפול רגשי" />
 
@@ -20,42 +25,64 @@
   <meta property="og:description" content="נטע שינפלד, עו״ס קלינית ופסיכותרפיסטית · MSW מאוניברסיטת ישיבה בניו יורק. טיפול CBT מבוסס ראיות." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nettashoenfeld.com/" />
-  <meta property="og:image" content="https://nettashoenfeld.com/netta.jpeg" />
+  <meta property="og:image" content="https://nettashoenfeld.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="נטע שינפלד – עובדת סוציאלית קלינית ופסיכותרפיסטית" />
+  <meta property="og:site_name" content="נטע שינפלד" />
   <meta property="og:locale" content="he_IL" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="נטע שינפלד | עובדת סוציאלית קלינית ופסיכותרפיסטית" />
   <meta name="twitter:description" content="נטע שינפלד, עו״ס קלינית ופסיכותרפיסטית · MSW מאוניברסיטת ישיבה בניו יורק. טיפול CBT מבוסס ראיות." />
-  <meta name="twitter:image" content="https://nettashoenfeld.com/netta.jpeg" />
+  <meta name="twitter:image" content="https://nettashoenfeld.com/og-image.jpg" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preload" href="fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
   <!-- Schema.org -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "PsychologicalTreatment",
-    "name": "נטע שינפלד – עובדת סוציאלית קלינית ופסיכותרפיסטית",
-    "description": "עובדת סוציאלית קלינית ופסיכותרפיסטית · טיפול CBT מבוסס ראיות",
-    "provider": {
-      "@type": "Person",
-      "name": "נטע שינפלד",
-      "jobTitle": "עובדת סוציאלית קלינית, MSW",
-      "email": "netta.shoenfeld@gmail.com",
-      "alumniOf": ["Yeshiva University", "אוניברסיטת תל אביב"],
-      "memberOf": ["איט\"ה – האגודה הישראלית לטיפול קוגניטיבי התנהגותי"]
-    },
-    "availableService": {
-      "@type": "MedicalTherapy",
-      "name": "CBT - טיפול קוגניטיבי התנהגותי"
-    }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://nettashoenfeld.com/#website",
+        "url": "https://nettashoenfeld.com/",
+        "name": "נטע שינפלד",
+        "inLanguage": "he"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://nettashoenfeld.com/#netta",
+        "name": "נטע שינפלד",
+        "alternateName": "Netta Shoenfeld",
+        "url": "https://nettashoenfeld.com/",
+        "image": "https://nettashoenfeld.com/netta.jpeg",
+        "email": "netta.shoenfeld@gmail.com",
+        "jobTitle": "עובדת סוציאלית קלינית ופסיכותרפיסטית",
+        "description": "עובדת סוציאלית קלינית ופסיכותרפיסטית · טיפול CBT מבוסס ראיות",
+        "honorificSuffix": "MSW",
+        "knowsAbout": ["CBT – טיפול קוגניטיבי התנהגותי", "פסיכותרפיה", "טיפול בטראומה"],
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Yeshiva University" },
+          { "@type": "CollegeOrUniversity", "name": "אוניברסיטת תל אביב" }
+        ],
+        "worksFor": { "@type": "Hospital", "name": "המרכז הרפואי שיבא – תל השומר" },
+        "memberOf": { "@type": "Organization", "name": "איט\"ה – האגודה הישראלית לטיפול קוגניטיבי התנהגותי" }
+      }
+    ]
   }
   </script>
 
   <style>
+    /* Heebo is served from this site (no request to Google Fonts) */
+    @font-face { font-family: 'Heebo'; font-style: normal; font-weight: 300 900; font-display: swap; src: url(fonts/heebo-hebrew.woff2) format('woff2'); unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F; }
+    @font-face { font-family: 'Heebo'; font-style: normal; font-weight: 300 900; font-display: swap; src: url(fonts/heebo-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -66,7 +93,7 @@
       --cream:  #F8F5F1;
       --white:  #FFFFFF;
       --text:   #2B3A52;
-      --muted:  #6B7A8D;
+      --muted:  #5C6B7E;
       --border: #E4DDD5;
       --sage:   #8BA888;
     }
@@ -960,7 +987,7 @@
     .footer-brand .footer-logo span { color: var(--blush); }
     .footer-brand p { line-height: 1.8; max-width: 320px; }
 
-    .footer-links h4 {
+    .footer-links h3 {
       color: rgba(255,255,255,.7);
       font-size: .9rem;
       font-weight: 700;
@@ -982,7 +1009,7 @@
       padding: 1.2rem 1.5rem;
       border: 1px solid rgba(255,255,255,.08);
     }
-    .footer-emergency h4 {
+    .footer-emergency h3 {
       color: rgba(255,255,255,.7);
       font-size: .9rem;
       font-weight: 700;
@@ -1063,12 +1090,12 @@
       to   { opacity: 1; }
     }
 
-    .reveal {
+    .js .reveal {
       opacity: 0;
       transform: translateY(32px);
       transition: opacity .8s cubic-bezier(.4,0,.2,1), transform .8s cubic-bezier(.4,0,.2,1);
     }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .js .reveal.visible { opacity: 1; transform: translateY(0); }
     .reveal-delay-1 { transition-delay: .1s; }
     .reveal-delay-2 { transition-delay: .2s; }
     .reveal-delay-3 { transition-delay: .3s; }
@@ -1121,14 +1148,12 @@
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
       }
-      .reveal { opacity: 1; transform: none; }
+      .js .reveal { opacity: 1; transform: none; }
       .scroll-progress { display: none; }
     }
 
     /* ─── RESPONSIVE ─── */
     @media (max-width: 900px) {
-      .hamburger { display: flex; }
-      .nav-links { display: none; }
       .hero { grid-template-columns: 1fr; padding: 7rem 6% 4rem; text-align: center; }
       .hero p { margin: 0 auto 2rem; }
       .hero-actions { justify-content: center; }
@@ -1150,7 +1175,7 @@
     }
 
     @media (max-width: 600px) {
-      nav { padding: .9rem 4%; }
+      nav { padding: .55rem 4%; }
       section { padding: 5rem 5%; }
       .steps { grid-template-columns: 1fr; }
       .form-row { grid-template-columns: 1fr; }
@@ -1161,29 +1186,82 @@
       .cta-strip { padding: 2.5rem 5%; }
       .cta-strip p { font-size: 1.1rem; }
     }
+    /* ─── AUDIT FIXES (Dec 2026): contrast, focus, touch targets, small screens ─── */
+    .hero { min-height: 100svh; }
+    .hero::before { transform: translateY(var(--parallax, 0)); }
+    .hero::after { transform: translateY(calc(var(--parallax, 0) * -0.5)); }
+    .hero p { color: rgba(255,255,255,.8); }
+    /* the main button must stand out from the dark hero */
+    .hero .btn-primary { background: var(--cream); color: var(--navy); box-shadow: 0 8px 30px rgba(0,0,0,.3); min-height: 48px; }
+    .hero .btn-primary::before { background: var(--white); }
+    .hero .btn-primary:hover { box-shadow: 0 12px 35px rgba(0,0,0,.4); }
+
+    nav { padding-top: .55rem; padding-bottom: .55rem; }
+    nav.scrolled { padding-top: .4rem; padding-bottom: .4rem; }
+    /* the small badge on the photo: white on pink was 2.2:1, dark text is 5.3:1 */
+    .floating-badge2 { background: linear-gradient(135deg, #DDB3B3, var(--blush)); color: var(--navy); }
+
+    a.nav-logo { text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+    .nav-cta { display: inline-flex; align-items: center; min-height: 44px; }
+
+    /* visible keyboard focus on light and dark backgrounds */
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; box-shadow: 0 0 0 6px var(--sky); border-radius: 8px; }
+    .btn-primary:focus-visible, .nav-cta:focus-visible, .copy-email:focus-visible { border-radius: 50px; }
+
+    .skip-link { position: absolute; top: -100px; right: 1rem; z-index: 10000; background: var(--white); color: var(--navy); padding: .8rem 1.2rem; border-radius: 0 0 12px 12px; font-weight: 700; text-decoration: none; }
+    .skip-link:focus { top: 0; }
+    main:focus { outline: none; }
+
+    /* contact card */
+    .coming-soon-contact { max-width: 100%; }
+    .coming-soon-email { min-height: 44px; overflow-wrap: anywhere; }
+    .copy-email { font: inherit; font-size: .92rem; font-weight: 600; color: var(--navy); background: var(--cream); border: 1px solid var(--border); border-radius: 50px; padding: .55rem 1.4rem; min-height: 44px; cursor: pointer; transition: background .3s, border-color .3s; }
+    .copy-email:hover { background: var(--white); border-color: var(--sky); }
+    .copy-status { font-size: .88rem; color: var(--blue); min-height: 1.4em; }
+    .coming-soon-note { margin-top: 1.6rem; font-size: .95rem; color: var(--muted); }
+
+    /* footer: readable text and finger-sized phone links */
+    footer { color: rgba(255,255,255,.75); }
+    .footer-links a { color: rgba(255,255,255,.75); display: inline-flex; align-items: center; min-height: 44px; }
+    .footer-links li { margin-bottom: 0; }
+    .footer-emergency a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .35rem; white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
+
+    @media (max-width: 900px) {
+      .nav-links { gap: 0; }
+    }
+    @media (max-width: 600px) {
+      .coming-soon-contact { padding: 1.6rem 1.1rem; width: 100%; }
+      .coming-soon-email { font-size: clamp(.9rem, 4.4vw, 1.05rem); gap: .5rem; padding: .4rem .2rem; }
+      .floating-badge { left: -8px; }
+    }
+    /* the narrowest phones (folded screens): keep the long title word and the badge inside the screen */
+    @media (max-width: 360px) {
+      .hero { padding-left: 5%; padding-right: 5%; }
+      .hero h1 { font-size: clamp(1.7rem, 9.4vw, 2.4rem); }
+      .hero-badge { font-size: .74rem; padding: .4rem .8rem; }
+      .hero p { font-size: 1rem; }
+    }
+    /* phones held sideways: the hero should not need a full screen of padding */
+    @media (max-height: 480px) and (orientation: landscape) {
+      .hero { min-height: 0; padding-top: 5.5rem; padding-bottom: 3rem; }
+    }
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main">דילוג לתוכן</a>
 
 <!-- SCROLL PROGRESS -->
 <div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- NAV -->
-<nav id="navbar">
-  <div class="nav-logo">נטע שינפלד<span>.</span></div>
+<nav id="navbar" aria-label="ניווט ראשי">
+  <a class="nav-logo" href="#home">נטע שינפלד<span aria-hidden="true">.</span></a>
   <ul class="nav-links">
     <li><a href="#contact" class="nav-cta">צרו קשר</a></li>
   </ul>
-  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
-  </div>
 </nav>
 
-<!-- Mobile Menu -->
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#contact" onclick="toggleMenu()">צרו קשר</a>
-</div>
-
+<main id="main" tabindex="-1">
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-text">
@@ -1197,10 +1275,10 @@
   <div class="hero-visual">
     <div class="hero-card">
       <div class="hero-card-bg">
-        <img src="netta.jpeg" alt="נטע שינפלד" loading="lazy" />
+        <img src="netta.jpeg" alt="נטע שינפלד" width="523" height="797" fetchpriority="high" decoding="async" />
       </div>
       <div class="floating-badge">
-        <span class="icon">🧠</span>
+        <span class="icon" aria-hidden="true">🧠</span>
         <div>
           <div class="label">פסיכותרפיה</div>
           <div class="value">CBT</div>
@@ -1218,156 +1296,44 @@
   </svg>
 </div>
 
-<!-- ABOUT (content moved to Hero - hidden) -->
-<section id="about" hidden style="display:none !important">
-  <div class="about-visual reveal">
-    <div class="about-shape">
-      <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Room background -->
-        <rect width="400" height="500" rx="0" fill="#F8F5F1"/>
-        <rect x="0" y="0" width="400" height="360" fill="#EDE8E0"/>
-        <rect x="0" y="360" width="400" height="140" fill="#D9CFC3"/>
-        <ellipse cx="200" cy="420" rx="150" ry="45" fill="#D4A5A5" opacity=".25"/>
-        <ellipse cx="200" cy="420" rx="120" ry="35" fill="#D4A5A5" opacity=".15"/>
-        <rect x="155" y="30" width="90" height="110" rx="6" fill="#98C1D9" opacity=".35"/>
-        <rect x="155" y="30" width="90" height="110" rx="6" stroke="#C4B8A8" stroke-width="3" fill="none"/>
-        <line x1="200" y1="30" x2="200" y2="140" stroke="#C4B8A8" stroke-width="2"/>
-        <line x1="155" y1="85" x2="245" y2="85" stroke="#C4B8A8" stroke-width="2"/>
-        <path d="M150 28 Q140 80 145 142 L150 142 Q148 80 155 28Z" fill="#98C1D9" opacity=".2"/>
-        <path d="M250 28 Q260 80 255 142 L250 142 Q252 80 245 28Z" fill="#98C1D9" opacity=".2"/>
-        <rect x="20" y="50" width="80" height="100" rx="3" fill="#8B7355" opacity=".35"/>
-        <rect x="25" y="55" width="70" height="4" fill="#7A6548" opacity=".5"/>
-        <rect x="25" y="95" width="70" height="4" fill="#7A6548" opacity=".5"/>
-        <rect x="30" y="60" width="8" height="32" rx="1" fill="#3D5A80" opacity=".6"/>
-        <rect x="40" y="65" width="7" height="27" rx="1" fill="#D4A5A5" opacity=".6"/>
-        <rect x="49" y="62" width="9" height="30" rx="1" fill="#98C1D9" opacity=".5"/>
-        <rect x="60" y="67" width="6" height="25" rx="1" fill="#8BA888" opacity=".5"/>
-        <rect x="68" y="60" width="8" height="32" rx="1" fill="#2B3A52" opacity=".4"/>
-        <rect x="30" y="100" width="10" height="28" rx="1" fill="#98C1D9" opacity=".5"/>
-        <rect x="42" y="103" width="7" height="25" rx="1" fill="#D4A5A5" opacity=".5"/>
-        <rect x="51" y="100" width="9" height="28" rx="1" fill="#3D5A80" opacity=".5"/>
-        <rect x="62" y="105" width="8" height="23" rx="1" fill="#8BA888" opacity=".45"/>
-        <rect x="310" y="60" width="60" height="45" rx="2" fill="#FFFFFF" opacity=".7"/>
-        <rect x="310" y="60" width="60" height="45" rx="2" stroke="#C4B8A8" stroke-width="2" fill="none"/>
-        <line x1="325" y1="74" x2="355" y2="74" stroke="#98C1D9" stroke-width="1.5" opacity=".5"/>
-        <line x1="320" y1="82" x2="360" y2="82" stroke="#C4B8A8" stroke-width="1" opacity=".4"/>
-        <line x1="322" y1="88" x2="358" y2="88" stroke="#C4B8A8" stroke-width="1" opacity=".4"/>
-        <line x1="325" y1="94" x2="355" y2="94" stroke="#C4B8A8" stroke-width="1" opacity=".3"/>
-        <rect x="338" y="175" width="4" height="185" rx="2" fill="#C4B8A8"/>
-        <ellipse cx="340" cy="170" rx="22" ry="16" fill="#F5E6D0"/>
-        <ellipse cx="340" cy="170" rx="22" ry="16" stroke="#D9CFC3" stroke-width="1.5" fill="none"/>
-        <circle cx="340" cy="170" r="4" fill="#FFE4B5" opacity=".6"/>
-        <rect x="30" y="285" width="140" height="75" rx="18" fill="#98C1D9" opacity=".55"/>
-        <rect x="25" y="250" width="150" height="50" rx="16" fill="#98C1D9" opacity=".45"/>
-        <rect x="20" y="270" width="25" height="70" rx="12" fill="#98C1D9" opacity=".5"/>
-        <rect x="155" y="270" width="25" height="70" rx="12" fill="#98C1D9" opacity=".5"/>
-        <ellipse cx="70" cy="270" rx="25" ry="14" fill="#98C1D9" opacity=".3"/>
-        <ellipse cx="130" cy="270" rx="25" ry="14" fill="#98C1D9" opacity=".3"/>
-        <rect x="45" y="358" width="5" height="14" rx="2" fill="#7A6548" opacity=".5"/>
-        <rect x="150" y="358" width="5" height="14" rx="2" fill="#7A6548" opacity=".5"/>
-        <rect x="170" y="340" width="60" height="8" rx="4" fill="#8B7355" opacity=".5"/>
-        <rect x="178" y="348" width="4" height="24" rx="2" fill="#7A6548" opacity=".45"/>
-        <rect x="218" y="348" width="4" height="24" rx="2" fill="#7A6548" opacity=".45"/>
-        <rect x="185" y="330" width="14" height="12" rx="3" fill="#FFFFFF" opacity=".7"/>
-        <path d="M199 333 Q205 336 199 340" stroke="#C4B8A8" stroke-width="1.5" fill="none"/>
-        <path d="M189 326 Q191 320 189 314" stroke="#C4B8A8" stroke-width="1" opacity=".3" fill="none"/>
-        <path d="M195 325 Q197 318 195 312" stroke="#C4B8A8" stroke-width="1" opacity=".25" fill="none"/>
-        <rect x="208" y="328" width="10" height="14" rx="3" fill="#D4A5A5" opacity=".45"/>
-        <path d="M213 328 Q210 318 206 312" stroke="#8BA888" stroke-width="2" fill="none" stroke-linecap="round"/>
-        <path d="M213 326 Q216 316 220 311" stroke="#8BA888" stroke-width="2" fill="none" stroke-linecap="round"/>
-        <path d="M213 330 Q208 322 204 320" stroke="#8BA888" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".7"/>
-        <ellipse cx="206" cy="311" rx="5" ry="3.5" fill="#8BA888" opacity=".5" transform="rotate(-20 206 311)"/>
-        <ellipse cx="220" cy="310" rx="5" ry="3.5" fill="#8BA888" opacity=".5" transform="rotate(15 220 310)"/>
-        <rect x="250" y="290" width="100" height="70" rx="16" fill="#3D5A80" opacity=".35"/>
-        <rect x="255" y="250" width="95" height="55" rx="14" fill="#3D5A80" opacity=".3"/>
-        <rect x="245" y="275" width="22" height="65" rx="10" fill="#3D5A80" opacity=".35"/>
-        <rect x="340" y="275" width="22" height="65" rx="10" fill="#3D5A80" opacity=".35"/>
-        <rect x="265" y="358" width="5" height="14" rx="2" fill="#7A6548" opacity=".5"/>
-        <rect x="335" y="358" width="5" height="14" rx="2" fill="#7A6548" opacity=".5"/>
-        <ellipse cx="55" cy="278" rx="16" ry="20" fill="#D4A5A5" opacity=".35" transform="rotate(-10 55 278)"/>
-        <ellipse cx="145" cy="280" rx="14" ry="18" fill="#F5E6D0" opacity=".4" transform="rotate(8 145 280)"/>
-        <rect x="290" y="295" width="24" height="30" rx="3" fill="#FFFFFF" opacity=".6" transform="rotate(-5 290 295)"/>
-        <line x1="294" y1="303" x2="310" y2="302" stroke="#98C1D9" stroke-width="1" opacity=".4"/>
-        <line x1="294" y1="309" x2="310" y2="308" stroke="#98C1D9" stroke-width="1" opacity=".35"/>
-        <line x1="294" y1="315" x2="306" y2="314" stroke="#98C1D9" stroke-width="1" opacity=".3"/>
-        <line x1="312" y1="293" x2="318" y2="283" stroke="#3D5A80" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
-        <rect x="157" y="275" width="16" height="10" rx="2" fill="#FFFFFF" opacity=".5"/>
-        <rect x="162" y="272" width="6" height="5" rx="2" fill="#F8F5F1" opacity=".6"/>
-        <rect x="365" y="385" width="22" height="30" rx="5" fill="#8B7355" opacity=".4"/>
-        <path d="M376 385 Q370 355 358 340" stroke="#8BA888" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <path d="M376 382 Q382 350 394 335" stroke="#8BA888" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <path d="M376 390 Q368 368 355 358" stroke="#8BA888" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/>
-        <path d="M376 388 Q384 365 396 355" stroke="#8BA888" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/>
-        <ellipse cx="356" cy="338" rx="12" ry="8" fill="#8BA888" opacity=".45" transform="rotate(-30 356 338)"/>
-        <ellipse cx="395" cy="333" rx="12" ry="8" fill="#8BA888" opacity=".45" transform="rotate(25 395 333)"/>
-        <ellipse cx="353" cy="356" rx="10" ry="7" fill="#8BA888" opacity=".35" transform="rotate(-15 353 356)"/>
-        <ellipse cx="398" cy="353" rx="10" ry="7" fill="#8BA888" opacity=".35" transform="rotate(20 398 353)"/>
-        <rect x="12" y="395" width="18" height="25" rx="4" fill="#D4A5A5" opacity=".35"/>
-        <path d="M21 395 Q16 375 10 365" stroke="#8BA888" stroke-width="2" fill="none" stroke-linecap="round"/>
-        <path d="M21 393 Q26 373 32 363" stroke="#8BA888" stroke-width="2" fill="none" stroke-linecap="round"/>
-        <ellipse cx="9" cy="363" rx="8" ry="5" fill="#8BA888" opacity=".4" transform="rotate(-25 9 363)"/>
-        <ellipse cx="33" cy="361" rx="8" ry="5" fill="#8BA888" opacity=".4" transform="rotate(20 33 361)"/>
-        <circle cx="340" cy="170" r="50" fill="#FFE4B5" opacity=".06"/>
-        <circle cx="340" cy="170" r="80" fill="#FFE4B5" opacity=".03"/>
-      </svg>
-    </div>
-    <div class="about-chip">
-      <span class="big">CBT</span>
-      <span class="sm">מוסמכת</span>
-    </div>
-  </div>
-  <div class="about-text reveal">
-    <span class="section-tag">אודותי</span>
-    <h2 class="section-title">נטע שינפלד –<br />עובדת סוציאלית קלינית ופסיכותרפיסטית</h2>
-    <p class="section-sub">
-      בוגרת תואר שני (MSW) בעבודה סוציאלית קלינית מאוניברסיטת ישיבה בניו יורק, ותואר ראשון (B.A) בפסיכולוגיה מאוניברסיטת תל אביב. עבדתי במרכז הרפואי שיבא – תל השומר, ומשנת 2018 מנהלת קליניקה פרטית. חברה באיט"ה – האגודה הישראלית לטיפול קוגניטיבי התנהגותי.
-    </p>
-    <div class="traits">
-      <div class="trait">MSW – ישיבה יוניברסיטי, NY</div>
-      <div class="trait">מרכז רפואי שיבא</div>
-      <div class="trait">CBT · פסיכודינמי</div>
-      <div class="trait">טיפול מבוסס ראיות</div>
-      <div class="trait">פגישות פרונטליות וזום</div>
-    </div>
-  </div>
-</section>
-
-
-<!-- COMING SOON -->
-<section id="contact" class="coming-soon">
+<!-- CONTACT -->
+<section id="contact" class="coming-soon" aria-labelledby="contact-title">
   <div class="coming-soon-inner reveal">
-    <div class="coming-soon-mark">✦</div>
-    <span class="section-tag">בקרוב</span>
-    <h2 class="section-title">תוכן נוסף בדרך</h2>
+    <div class="coming-soon-mark" aria-hidden="true">✦</div>
+    <span class="section-tag">יצירת קשר</span>
+    <h2 class="section-title" id="contact-title">אשמח לשמוע מכם</h2>
     <div class="coming-soon-contact">
-      <p class="coming-soon-label">לפניות בינתיים:</p>
+      <p class="coming-soon-label">לפניות:</p>
       <a href="mailto:netta.shoenfeld@gmail.com" class="coming-soon-email">
-        <span class="ci-icon">✉️</span>
+        <span class="ci-icon" aria-hidden="true">✉️</span>
         <span>netta.shoenfeld@gmail.com</span>
       </a>
+      <button type="button" class="copy-email" data-copy="netta.shoenfeld@gmail.com" hidden>העתקת הכתובת</button>
+      <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
     </div>
+    <p class="coming-soon-note">תוכן נוסף יעלה לאתר בקרוב.</p>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer>
   <div class="footer-grid">
     <div class="footer-brand">
-      <div class="footer-logo">נטע שינפלד<span>.</span></div>
+      <div class="footer-logo">נטע שינפלד<span aria-hidden="true">.</span></div>
       <p>עובדת סוציאלית קלינית ופסיכותרפיסטית · MSW מאוניברסיטת ישיבה. סביבה בטוחה, חמה ומקצועית.</p>
     </div>
     <div class="footer-links">
-      <h4>ניווט מהיר</h4>
+      <h3>ניווט מהיר</h3>
       <ul>
         <li><a href="#contact">צרו קשר</a></li>
       </ul>
     </div>
     <div class="footer-emergency">
-      <h4>קווי חירום</h4>
+      <h3>קווי חירום</h3>
       <p>
         במצב חירום נפשי, אנא פנו לשירותי החירום:<br />
-        <a href="tel:1201">ער"ן – 1201</a> · <a href="tel:*8000">עמותת SOS – *8000</a><br />
-        מוקד חירום – 101
+        <a href="tel:1201">ער"ן – 1201</a> · <a href="tel:101">מוקד חירום – 101</a>
       </p>
     </div>
   </div>
@@ -1378,109 +1344,6 @@
   </div>
 </footer>
 
-<script>
-  // Navbar scroll effect + progress bar
-  const navbar = document.getElementById('navbar');
-  const scrollProgress = document.getElementById('scrollProgress');
-  window.addEventListener('scroll', () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 20);
-    // Scroll progress
-    const scrollTop = window.scrollY;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const progress = docHeight > 0 ? scrollTop / docHeight : 0;
-    scrollProgress.style.transform = `scaleX(${progress})`;
-  });
-
-  // Hamburger menu
-  function toggleMenu() {
-    document.getElementById('hamburger').classList.toggle('active');
-    document.getElementById('mobileMenu').classList.toggle('open');
-    document.body.style.overflow = document.getElementById('mobileMenu').classList.contains('open') ? 'hidden' : '';
-  }
-
-  // Scroll reveal
-  const reveals = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-  reveals.forEach(el => observer.observe(el));
-
-  // FAQ accordion
-  function toggleFaq(el) {
-    const item = el.parentElement;
-    const wasOpen = item.classList.contains('open');
-    // Close all
-    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
-    // Toggle clicked
-    if (!wasOpen) item.classList.add('open');
-  }
-
-  // Forms are now handled by FormSubmit.co (no JS needed)
-
-  // Parallax on hero background shapes (desktop only)
-  const hero = document.querySelector('.hero');
-  if (window.innerWidth > 900) {
-    window.addEventListener('scroll', () => {
-      const y = window.scrollY;
-      if (y < window.innerHeight) {
-        hero.style.setProperty('--parallax', y * 0.3 + 'px');
-      }
-    }, { passive: true });
-  }
-  // Apply parallax via CSS custom property
-  const style = document.createElement('style');
-  style.textContent = `.hero::before { transform: translateY(var(--parallax, 0)); } .hero::after { transform: translateY(calc(var(--parallax, 0) * -0.5)); }`;
-  document.head.appendChild(style);
-
-  // Testimonial carousel
-  (function() {
-    const track = document.getElementById('testimonialsTrack');
-    const dots = document.querySelectorAll('.carousel-dot');
-    if (!track || !dots.length) return;
-    let current = 0;
-    const total = dots.length;
-    let interval;
-
-    function goTo(i) {
-      current = i;
-      const isMobile = window.innerWidth <= 900;
-      const shift = isMobile ? i * 100 : i * 33.5;
-      track.style.transform = `translateX(${shift}%)`;
-      dots.forEach((d, idx) => d.classList.toggle('active', idx === i));
-    }
-
-    function next() {
-      goTo((current + 1) % total);
-    }
-
-    function startAuto() {
-      interval = setInterval(next, 4500);
-    }
-
-    dots.forEach(d => d.addEventListener('click', () => {
-      clearInterval(interval);
-      goTo(parseInt(d.dataset.index));
-      startAuto();
-    }));
-
-    // Touch/swipe support
-    let startX = 0;
-    track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; clearInterval(interval); }, { passive: true });
-    track.addEventListener('touchend', e => {
-      const diff = startX - e.changedTouches[0].clientX;
-      if (Math.abs(diff) > 50) {
-        diff > 0 ? goTo(Math.min(current + 1, total - 1)) : goTo(Math.max(current - 1, 0));
-      }
-      startAuto();
-    }, { passive: true });
-
-    startAuto();
-  })();
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>
