@@ -1215,6 +1215,12 @@
     .skip-link:focus { top: 0; }
     main:focus { outline: none; }
 
+    /* contact area: compact, without the tall empty band around it */
+    .coming-soon { min-height: 0; padding: 4.5rem 8% 4rem; }
+    .coming-soon-mark { font-size: 1.8rem; margin-bottom: .5rem; }
+    .coming-soon .section-title { margin-bottom: 1.4rem; }
+    .coming-soon-contact { padding: 1.4rem 2.2rem 1.6rem; gap: .5rem; border-radius: 20px; }
+
     /* contact card */
     .coming-soon-contact { max-width: 100%; }
     .coming-soon-email { min-height: 44px; overflow-wrap: anywhere; }
@@ -1222,7 +1228,7 @@
     .copy-email:hover { background: var(--white); border-color: var(--sky); }
     .copy-status { font-size: .88rem; color: var(--blue); }
     .copy-status:empty { position: absolute; }
-    .coming-soon-note { margin-top: 1.6rem; font-size: .95rem; color: var(--muted); }
+    .coming-soon-note { margin-top: 1.2rem; font-size: .95rem; color: var(--muted); }
 
     /* footer: readable text and finger-sized phone links */
     footer { color: rgba(255,255,255,.75); }
@@ -1234,7 +1240,8 @@
       .nav-links { gap: 0; }
     }
     @media (max-width: 600px) {
-      .coming-soon-contact { padding: 1.6rem 1.1rem; width: 100%; }
+      .coming-soon { padding: 3.5rem 5% 3rem; }
+      .coming-soon-contact { padding: 1.3rem 1.1rem 1.5rem; width: 100%; }
       .coming-soon-email { font-size: clamp(.9rem, 4.4vw, 1.05rem); gap: .5rem; padding: .4rem .2rem; }
       .floating-badge { left: -8px; }
     }
