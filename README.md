@@ -7,7 +7,7 @@ Everything is plain HTML, so a change pushed to `main` is live a minute or two l
 
 | File | What it is |
 |---|---|
-| `index.html` | The live page: introduction, contact details, emergency numbers. Styles are inside the file. |
+| `index.html` | The live page: introduction and contact details. Styles are inside the file. |
 | `site.js` | Small behaviours for `index.html`: header shadow, scroll bar, reveal-on-scroll, "copy address" button. |
 | `thanks.html` | "Thank you" page for a contact form. Only used by the draft below. Hidden from search engines. |
 | `404.html` | Shown for addresses that do not exist. |
@@ -40,4 +40,4 @@ The settings script switches off every advertising use of the data (`ad_storage`
 
 ## Before the fuller draft goes live
 
-`index-full.html` has a contact form that sends enquiries through FormSubmit, an outside service, with its spam check switched off. Before using it: confirm Netta is comfortable with a third party handling enquiry emails, switch the spam check back on, and review the draft's wording and the emergency numbers.
+`index-full.html` has a contact form that sends enquiries through FormSubmit, an outside service, with its spam check switched off. Before using it: confirm Netta is comfortable with a third party handling enquiry emails, switch the spam check back on, and review the draft's wording.
